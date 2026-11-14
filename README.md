@@ -12,6 +12,7 @@ For the past year I have been working AI-natively — Claude Code as a primary d
 `ui ───────────────` React · Next · Astro · Lexical · Tailwind · SASS · Storybook<br>
 `state ────────────` MobX · Flux · Yjs · gRPC<br>
 `desktop ──────────` Tauri · Electron<br>
+`mobile ───────────` Swift<br>
 `build ────────────` Vite · Bun · Rolldown · Webpack · Gulp<br>
 `graphics ─────────` Three.js · D3 · PixiJS · WebGL · Canvas<br>
 `data ─────────────` SQLite · PostgreSQL · MongoDB · MySQL · Redis<br>
