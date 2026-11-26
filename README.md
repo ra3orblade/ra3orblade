@@ -41,4 +41,4 @@ For the past year I have been working AI-natively — Claude Code as a primary d
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ra3orblade&theme=tokyonight" />
 
-<img src="tokens.svg" alt="Claude Code token usage" />
+<a href="https://github.com/ra3orblade/tokenmap"><img src="tokens.svg" alt="Claude Code token usage" /></a>
