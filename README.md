@@ -39,6 +39,7 @@ For the past year I have been working AI-natively — Claude Code as a primary d
 `swarm ────────────` [getswarm.vercel.app](https://getswarm.vercel.app/)<br>
 `lineofsites ──────` [lineofsites.com](https://lineofsites.com)<br>
 `brainstorm ───────` [getbrainstorm.online](https://getbrainstorm.online)<br>
+`agentmeter ───────` [github.com/ra3orblade/agentmeter](https://github.com/ra3orblade/agentmeter)<br>
 `npm ──────────────` [@react-fancy-menus/core](https://www.npmjs.com/package/@react-fancy-menus/core)<br>
 `linkedin ─────────` [linkedin.com/in/ra3orblade](https://linkedin.com/in/ra3orblade)<br>
 `x ────────────────` [x.com/Ra3orbladez](https://x.com/Ra3orbladez)<br>
