@@ -8,14 +8,19 @@ For the past year I have been working AI-natively — Claude Code as a primary d
 
 ### ◇ Stack
 
-`language ─────────` TypeScript · JS · Node · Go · Rust · PHP<br>
-`ui ───────────────` React · Next · Astro · Lexical · Tailwind · SASS · Storybook<br>
-`state ────────────` MobX · Flux · Yjs · gRPC<br>
-`desktop ──────────` Tauri · Electron<br>
-`mobile ───────────` Swift<br>
-`build ────────────` Vite · Bun · Rolldown · Webpack · Gulp<br>
-`graphics ─────────` Three.js · D3 · PixiJS · WebGL · Canvas<br>
-`data ─────────────` SQLite · PostgreSQL · MongoDB · MySQL · Redis<br>
+`language ─────────` TypeScript · JS · Node · Rust · Go · Swift · C# · Python · PHP<br>
+`ui ───────────────` React · Next · Astro · Lexical · Tailwind · Radix · shadcn/ui · dnd-kit · Storybook · SASS<br>
+`state ────────────` Zustand · TanStack Query · MobX · Flux<br>
+`realtime ─────────` Yjs · WebSockets · Socket.IO · gRPC · Connect · MCP<br>
+`backend ──────────` Axum · Tokio · Fastify · Hono · Stripe · Better Auth<br>
+`data ─────────────` SQLite · PostgreSQL · Redis · Neo4j · Prisma · Drizzle · sqlx · MongoDB · MySQL<br>
+`desktop ──────────` Tauri · Electron · napi-rs<br>
+`apple ────────────` SwiftUI · Metal<br>
+`graphics ─────────` Three.js · React Three Fiber · WebGPU · wgpu · WebAssembly · PixiJS · D3 · WebGL · Canvas<br>
+`games ────────────` Unity · Godot<br>
+`build ────────────` Vite · Bun · Turborepo · Rolldown · Biome · Webpack · Gulp<br>
+`testing ──────────` Playwright · Vitest · Testing Library<br>
+`infra ────────────` Docker · GitHub Actions · Vercel · Sentry · PostHog<br>
 `practice ─────────` Claude Code · Grok Build · SDD · Loops
 
 ### ◇ Timeline
